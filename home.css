@@ -60,3 +60,6 @@ header{flex-wrap:wrap;gap:.75rem 1.5rem}
 /* .wrap was cancelling the header and footer padding */
 header.wrap{padding-top:1.75rem;padding-bottom:1.25rem}
 footer.wrap{padding-top:2rem;padding-bottom:3rem}
+/* larger logo and name */
+.brand{font-size:1.4rem;letter-spacing:-.01em;gap:.75rem}
+.brand img{width:46px;height:46px;border-radius:11px}
